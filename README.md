@@ -8,6 +8,11 @@ Fallback site: <https://jhm-lee-labs.pages.dev>
 
 Active mailbox (iCloud-backed): <jin-ho.lee@jhmlee.com>
 
+## Public projects
+
+- [Badminton Vision](https://github.com/Jin-HoMLee/badminton-vision) — a Chrome extension for analyzing and labeling badminton rallies on YouTube.
+- [Splice Neoepitope Pipeline](https://github.com/Jin-HoMLee/splice-neoepitope-pipeline) — a Snakemake workflow for predicting cancer neoepitopes from alternative splicing.
+
 ## Local preview
 
 This site has no build step or runtime dependencies. From the project root:
