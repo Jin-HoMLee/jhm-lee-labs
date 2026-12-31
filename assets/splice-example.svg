@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 180">
+  <style>
+    text { font: 500 13.5px 'IBM Plex Sans', system-ui, sans-serif; fill: currentColor; }
+    .main { font-size: 15px; font-weight: 700; letter-spacing: -.2px; }
+    .note { font-weight: 650; }
+    .id { font: 500 14px 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; }
+    .bold { font-weight: 700; }
+  </style>
+  <rect x=".5" y=".5" width="269" height="179" fill="#fff" stroke="#d6d9df"/>
+  <path d="M1 1.5H269" stroke="#e84d42" stroke-width="2"/>
+  <text x="12" y="22" class="main" color="#31333f">Predictions</text>
+  <text x="258" y="22" text-anchor="end" color="#555965">Fictional example</text>
+  <rect x="12" y="32" width="246" height="103" rx="4" stroke="#d5d9df" fill="#fff"/>
+  <path d="M12.5 36Q12.5 32.5 16 32.5H254Q257.5 32.5 257.5 36V58H12.5Z" fill="#f0f2f6"/>
+  <path d="M12.5 109H257.5V131Q257.5 134.5 254 134.5H16Q12.5 134.5 12.5 131Z" fill="#fff1ed"/>
+  <path d="M12 58H258M12 83.5H258M12 109H258M137 32V135" stroke="#d5d9df" stroke-width=".9"/>
+  <path d="M13 109V134" stroke="#bd3329" stroke-width="3"/>
+  <g color="#4a4e5e"><text x="25" y="50" class="note">Candidate</text><text x="151" y="50" class="note">Junction</text></g>
+  <g color="#595e6a"><text x="25" y="76" class="id">C-01</text><text x="151" y="76" class="id">J-04</text><text x="25" y="101" class="id">C-02</text><text x="151" y="101" class="id">J-06</text></g>
+  <text x="25" y="127" class="id bold" color="#31333f">C-03</text><text x="151" y="127" class="id bold" color="#31333f">J-08</text>
+  <ellipse cx="168" cy="122" rx="25" ry="10.6" transform="rotate(-3 168 122)" fill="none" stroke="#b02e25" stroke-width="1.7"/>
+  <path d="M130 157Q156 157 164 138m-7 3 7-3 2 7" fill="none" stroke="#b02e25" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"/>
+  <text x="13" y="162" class="note" color="#a52b23">Reported origin</text>
+</svg>

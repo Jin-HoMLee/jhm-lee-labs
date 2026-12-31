@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 180">
+  <style>
+    text { font: 500 13.5px 'IBM Plex Sans', system-ui, sans-serif; fill: currentColor; }
+    .main { font-size: 15px; font-weight: 700; letter-spacing: -.2px; }
+    .note { font-weight: 650; }
+    .id { font: 500 14px 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; }
+  </style>
+  <defs>
+    <linearGradient id="labs-court" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#125850"/><stop offset="1" stop-color="#208473"/></linearGradient>
+    <linearGradient id="labs-floor" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#122935"/><stop offset="1" stop-color="#23505f"/></linearGradient>
+    <clipPath id="labs-video"><rect x="0" y="31" width="270" height="75"/></clipPath>
+  </defs>
+  <rect width="270" height="180" fill="#10161a"/>
+  <text x="12" y="21" class="main" color="#eef4f6">Rally 7</text>
+  <text x="258" y="21" text-anchor="end" color="#c3ced3">Fictional example</text>
+  <g clip-path="url(#labs-video)">
+    <rect y="31" width="270" height="75" fill="url(#labs-floor)"/>
+    <path d="M0 39H270M0 42H270" stroke="#587080" stroke-width=".65" opacity=".55"/>
+    <path d="M0 32H270V38H0Z" fill="#0e2029"/>
+    <path d="M5 35h60m5 0h46m40 0h48m5 0h56" fill="none" stroke="#a0b7bc" stroke-width="1.5" stroke-dasharray="12 5" opacity=".26"/>
+    <path d="M72 45H198L256 111H14Z" fill="url(#labs-court)"/>
+    <g stroke="#e1eee8" fill="none" stroke-linejoin="round" opacity=".86">
+      <path d="M77 46H193L239 104H31Z M73 51H197M66 60H204M51 79H219M39 94H231M135 46V60M135 79V104M85 46 45 104M185 46 225 104" stroke-width=".9"/>
+    </g>
+    <ellipse cx="156" cy="55" rx="10" ry="1.5" fill="#0c2731" opacity=".55"/>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M156 48l-4 3-3 4m8-7 4 2 3 5" stroke="#172531" stroke-width="2.8"/>
+      <path d="M149 55h-2m17 0h2" stroke="#ecf0ea" stroke-width="1.8"/>
+      <path d="m155 46-5-3-3-4m11 7 5 1 4-2" stroke="#f2c197" stroke-width="1.7"/>
+      <path d="M155 44l2 5" stroke="#ff825e" stroke-width="5.2"/>
+      <circle cx="154.5" cy="40.5" r="2.4" fill="#eed1b4"/><path d="M152.5 40q1-3.1 4-1" stroke="#142333" stroke-width="1.8"/>
+      <path d="M147 39l-2-2" stroke="#fff" stroke-width=".7"/><ellipse cx="143.7" cy="35.7" rx="1.4" ry="2.4" transform="rotate(-36 143.7 35.7)" stroke="#f6f1d8" stroke-width=".7"/>
+    </g>
+    <path d="M54 58Q135 61 216 58V67H54Z" fill="#0b1c28" opacity=".57"/>
+    <path d="M54 58Q135 61 216 58" fill="none" stroke="#ecefe2" stroke-width="1.3"/>
+    <path d="M54 57v13m162-13v13" stroke="#e1cf55" stroke-width="2.5"/>
+    <path d="M56 61H214M56 64H214" stroke="#bdd8d4" opacity=".38" stroke-width=".5"/>
+    <ellipse cx="103" cy="94" rx="15" ry="2.3" fill="#0a2b31" opacity=".5"/>
+    <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M102 80l-6 7-5 5m15-12 5 4 4 9" stroke="#efc19c" stroke-width="3.6"/>
+      <path d="M103 80l-5 6m6-6 6 4" stroke="#172333" stroke-width="5"/>
+      <path d="M91 92l-4 1m28 0h4" stroke="#fff" stroke-width="2.6"/>
+      <path d="m99 70-6 3-7 1m19-3 6-4 4-8" stroke="#edc8a9" stroke-width="2.8"/>
+      <path d="M115 59l3-4.5" stroke="#fff" stroke-width="1.2"/><ellipse cx="120.2" cy="52.1" rx="2.8" ry="4.7" transform="rotate(32 120.2 52.1)" stroke="#e9f894" stroke-width="1.3"/>
+      <circle cx="100.5" cy="65" r="3.7" fill="#151f29"/>
+      <path d="m97 69 8-2 2 12-8 1z" fill="#edf2f2" stroke="#d3e2e8"/>
+      <path d="m99 72 6-1" stroke="#31889a" stroke-width="1.7"/>
+      <path d="m124 47 1.2-3.4 2.8 1.8-3.2 2.4z" fill="#fff"/>
+    </g>
+  </g>
+  <path d="M14 121H256" stroke="#55646c" stroke-width="2"/><path d="M14 121H152" stroke="#c8f04a" stroke-width="2"/>
+  <g stroke="#e3ebee" stroke-width="2.5" stroke-linecap="round"><path d="M36 118v6m52-6v6m123-6v6m31-6v6"/></g>
+  <path d="M152 110v21" stroke="#c8f04a" stroke-width="1.5"/><circle cx="152" cy="121" r="5" fill="#c8f04a" stroke="#10161a" stroke-width="1.7"/>
+  <text x="13" y="155" class="id" color="#c3ced3">00:18</text>
+  <rect x="64" y="136" width="66" height="27" rx="4" stroke="#c8f04a" fill="#28351e"/>
+  <text x="97" y="155" text-anchor="middle" class="main" color="#eef4f6">Smash</text>
+  <path d="M158 155Q150 148 136 150m6-5-6 5 7 3" fill="none" stroke="#c8f04a" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"/>
+  <text x="258" y="164" class="note" color="#c8f04a" text-anchor="end">Manual label</text>
+</svg>

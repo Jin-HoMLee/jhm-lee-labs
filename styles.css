@@ -185,6 +185,17 @@ h2 { margin-bottom: 0; font-size: clamp(2.5rem, 5vw, 4.5rem); }
 .work-card p { max-width: 28rem; color: var(--muted); font-size: .9rem; }
 .work-card .card-boundary { padding-left: .8rem; border-left: 2px solid var(--accent); font-size: .79rem; }
 .work-card .card-positioning { max-width: 30rem; margin-bottom: 1.15rem; color: var(--ink); font-size: 1rem; letter-spacing: -.01em; }
+.card-example { margin: 0 0 1.25rem; max-width: 30rem; }
+.card-example img { display: block; width: 100%; height: auto; }
+.card-example figcaption { margin-top: .625rem; color: var(--green); font-size: .9rem; font-weight: 500; line-height: 1.5; }
+@media (width > 820px) {
+  @supports (grid-template-rows: subgrid) {
+    /* Share the eight featured rows so longer headings and summaries don't stagger the examples. */
+    .work-card { grid-row: span 8; }
+    .work-card-featured { display: grid; grid-template-rows: subgrid; row-gap: 0; align-items: start; }
+    .work-card-featured .text-link { justify-self: start; }
+  }
+}
 .card-list { margin: 0 0 1.5rem; padding: 0; list-style: none; }
 .card-list li { position: relative; margin-bottom: .6rem; padding-left: 1rem; color: var(--muted); font-size: .88rem; }
 .card-list li::before { content: ""; position: absolute; left: 0; top: .68em; width: .42rem; height: 1px; background: var(--accent); }
